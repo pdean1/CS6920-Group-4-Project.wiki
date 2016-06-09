@@ -14,6 +14,7 @@ Here are some links to some really good wikis for referencing:
 Code
 - **C#**
   - [Connect C# to MySQL] (http://www.codeproject.com/Articles/43438/Connect-C-to-MySQL)
+  - [C# MySQL Tutorial] (http://zetcode.com/db/mysqlcsharptutorial/)
 - **MySQL**
   - [MySQL Documentation] (http://dev.mysql.com/doc/)
   - [Server Error Codes and Messages] (http://dev.mysql.com/doc/refman/5.7/en/error-messages-server.html)
