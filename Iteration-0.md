@@ -16,9 +16,10 @@ Visual Studio
 #### [XAMMP] (https://www.apachefriends.org/index.html)
 - Apache Server
 - MySQL (For writing code in development.)
+
 #### MySQL (http://dev.mysql.com/doc/)
 #### [C# Windows Forms] (https://msdn.microsoft.com/en-us/library/618ayhy6.aspx)
 #### Server
-##### [Free MySQL Hosting] (https://www.freemysqlhosting.net/)
-Patrick Dean has access to this service.
+- [Free MySQL Hosting] (https://www.freemysqlhosting.net/)
+  - Patrick Dean has access to this service.
 
