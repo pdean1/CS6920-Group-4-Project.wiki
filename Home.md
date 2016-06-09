@@ -17,3 +17,4 @@ Code
 - **MySQL**
   - [MySQL Documentation] (http://dev.mysql.com/doc/)
   - [Server Error Codes and Messages] (http://dev.mysql.com/doc/refman/5.7/en/error-messages-server.html)
+  - [Client Error Codes and Messages] (http://dev.mysql.com/doc/refman/5.7/en/error-messages-client.html)
