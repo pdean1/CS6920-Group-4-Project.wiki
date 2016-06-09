@@ -1,6 +1,10 @@
 # Project Overview
 A paragraph
 ## Vision Statement
-A paragraph
+TODO
 ## Elevator Pitch
-A paragraph
+TODO
+## Goal for Iteration One
+TODO
+## Assignments for Iteration One
+TODO
