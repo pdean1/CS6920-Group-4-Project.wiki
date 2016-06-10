@@ -5,6 +5,6 @@ The purpose of our application is so that users may track their spending and bud
 ## Elevator Pitch
 _TODO_
 ## Goal for Iteration One
-TODO
+We would like to have a basic mockup or wire sketch for visualization. The User interface designed and a partly functional basic app. Hard coded dummy information for budget testing. Faux Log in for signing in a user for testing. Front end testing of the UI and login. Authentication for login screen. Splash welcome screen that displays user’s name once logged in.
 ## Assignments for Iteration One
 TODO
