@@ -2,9 +2,9 @@
 
 ## Source Control
 #### GitHub
-[Repository] (https://github.com/pdean1/CS6920-Group-4-Project)
+We are using GitHub as our source repository. Link: [Repository] (https://github.com/pdean1/CS6920-Group-4-Project).
 #### GutHub Desktop
-This is used for manipulating the repository on the desktop: [GitHub Desktop] (https://desktop.github.com/).
+To manipulate our repository on the desktop we are using [GitHub Desktop] (https://desktop.github.com/). It is a simple, easy to use tool for manipulating projects stored on GitHub.
 
 ## Automated Testing for C# Code
 #### [Creating Unit tests for your c# code] (http://www.codeproject.com/Articles/391465/Creating-Unit-tests-for-your-csharp-code)
