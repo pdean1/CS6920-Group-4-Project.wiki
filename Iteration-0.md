@@ -12,14 +12,19 @@ To manipulate our repository on the desktop we are using [GitHub Desktop] (https
 
 ## Tools and Platform
 #### IDE
-Visual Studio
-#### [XAMMP] (https://www.apachefriends.org/index.html)
-- Apache Server
-- MySQL (For writing code in development.)
+Our IDE of choice for developing the application is Visual Studio.
 
-#### MySQL (http://dev.mysql.com/doc/)
+#### [XAMMP] (https://www.apachefriends.org/index.html)
+XAMMP is a free locally hosted LAMP (Linux, Apache, MySQL, and PHP) Stack, perfect for testing code in development.
+- Apache Server
+- MySQL
+
+#### [MySQL] (http://dev.mysql.com/doc/)
+For database support will use Oracle's open source RDBMS, MySQL.
 #### [C# Windows Forms] (https://msdn.microsoft.com/en-us/library/618ayhy6.aspx)
+Our application will be written in C# and use Window's Forms.
 #### Server
 - [Free MySQL Hosting] (https://www.freemysqlhosting.net/)
   - Patrick Dean has access to this service.
+  - If access is dropped a fallback plan may be necessary. Looking into have two servers, just in case.
 
