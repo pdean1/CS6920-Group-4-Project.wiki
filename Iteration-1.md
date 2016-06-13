@@ -4,5 +4,3 @@ We would like to have a basic mockup or wire sketch for visualization. The User 
 - **Ivy Edelin** - UI Design and Mockup, Database Design, Story Board
 - **Tamiko Williams** - UI Design (Forms) and Mockup (if you guys agree), Wireframe
 - **Patrick Dean** - Database Backend, Database Design/Implementation Plan
-
-_TODO_
