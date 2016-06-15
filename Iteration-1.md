@@ -15,7 +15,7 @@ Our assignments are currently tracked through the Issues feature within GitHub. 
 
 * Ivy - (design story board for application flow, create wire frame in Visio, create forms, hard code dummy data) 
 * Tamiko - (design initial themes and mock-up for UI, create forms, manual UI testing, welcome screen)
-* Patrick - (design database entity and relationship chart, setup database in github, stub in code for database)
+* Patrick - (design database entity relationship diagram, setup database in github, stub in code for database)
 
 ## User Stories
 These user stories detail functionality that we believe is fit for the Application we are developing.
