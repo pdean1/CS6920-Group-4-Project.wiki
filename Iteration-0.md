@@ -30,12 +30,22 @@ Our application will be written in C# and use Window's Forms.
 
 ####Project Overview
 
-We are Group 4 for CS6920’s Group Project, composed of Ivy Edelin, Tamiko WIlliams, and Patrick Dean. Our focus is on producing a budgeting application written for the Windows Operating System named "Budget Buddy" that pulls data from a remote hosted MySQL Database Server. We understand that budgeting can be a painful and time intensive process for many people. We aim to solve these issues by providing users with an easy to use/understand interface that will allow them to see important and relevant information, such as spending statistics, on data that they provide.
+We are Group 4 for CS6920’s Group Project, composed of Ivy Edelin, Tamiko WIlliams, and Patrick Dean. Our focus is on producing a budgeting application written for the Windows Operating System named "Budget Buddy" that pulls data from a remote hosted MySQL Database Server. We understand that budgeting can be a painful and time intensive process for many people. We aim to solve these issues by providing users with an easy to use interface that will allow them to categorize their bills, get bill reminders, savings tips, setup multiple budgets, track income and expenses, see an overview of their income, expenses and remaining balance on a dashboard, and add/edit or delete bills with a touch of a button.
 
 ####Vision Statement
 
-The purpose of our application is to enable users to track their spending and budgets effectively and efficiently.
+Budget Buddy will enable users to track their spending and budgets effectively and efficiently in a user friendly environment that is simple and easy to use.
 
 ####Elevator Pitch
 
-Have you ever been stressed over your budget or have worried about your spending habits? Our easy and friendly tool helps you to plan for how your money will be spent and saved, all while tracking your actual spending habits. Our application can present you a true picture of your personal cash flow to help you answer the everyday question, "Can I really afford this?". Designed with your personal financial situation in mind, our application helps you make better informed financial decisions to allow you to have superior control over your money.
+We are Four Group Technologies, Inc. We create flexible usable software to fit into peoples everyday lives. Our goal is to elevate your life to the next level. Four Group Technologies, realized that in today's busy world it can be impossible to maintain control over all of your daily expenses, bills, unexpected events and incomes sources. That is why we developed "Budget Buddy", as a way to lift the burden and uncover the mystery without the tons of paper work.
+
+"Buddy Buddy", our latest software does just that. Ask yourself, "have you ever been stressed over your budget or had to worried about your spending habits?" If the answer is yes, then our easy and friendly application will help you plan for how your money is spent and saved, all while tracking your actual spending habits. We have designed our application with the average consumer in mind. So, in our application you will be presented with an accurate picture of your cash flow, tips to help you save and so much more. Budget Buddy answers the question, "Can I really afford this?". Created using everyday financial situations garnered from a wide range of sources, our application will help you make more informed financial decisions which in turn will allow you to have superior control over your finances.
+
+We would be happy to schedule a time to meet with you and discuss further all the benefits and features of our newest software application. We believe that together we can build a strong foundation for a solid future in spending. 
+
+Thank you and look forward to working together.
+
+Four Group Technologies, Inc. 
+
+ 
