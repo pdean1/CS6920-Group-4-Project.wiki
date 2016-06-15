@@ -1,5 +1,13 @@
 ## Goal for Iteration One
- 1. We would like to have a basic mockup or wire sketch for visualization. The User interface designed and a partly functional basic app. Hard coded dummy information for budget testing. Faux Log in for signing in a user for testing. Front end testing of the UI and login. Authentication for login screen. Splash welcome screen that displays user’s name once logged in.
+ 1. Basic mock-up or wire sketch for visualization. 
+ 2. User interface designed with basic forms, i.e. (welcome page, login popup, dashboard page, manage expense page)
+ 3. Hard coded dummy information for budget testing. 
+ 4. Log in for signing in a user for testing. 
+ 5. Front end manual testing of the UI and login. 
+ 6. Authentication class created for login. 
+ 7. Splash welcome screen that displays user’s name once logged in.
+
+
 ## Assignments for Iteration One
 Our assignments are currently tracked through the Issues feature within GitHub. Here our the [tasks for Iteration One] (https://github.com/pdean1/CS6920-Group-4-Project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1%22).
 
