@@ -13,9 +13,9 @@
 Our assignments are currently tracked through the Issues feature within GitHub. Here our the [tasks for Iteration One] (https://github.com/pdean1/CS6920-Group-4-Project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1%22).
 ### Assignments to be picked up
 
-Ivy - (design story board for application flow, create wire frame in Visio, create forms, hard code dummy data) 
-Tamiko - (design initial themes and mock-up for UI, create forms, manual UI testing, welcome screen)
-Patrick - (design database entity and relationship chart, setup database in github, stub in code for database)
+* Ivy - (design story board for application flow, create wire frame in Visio, create forms, hard code dummy data) 
+* Tamiko - (design initial themes and mock-up for UI, create forms, manual UI testing, welcome screen)
+* Patrick - (design database entity and relationship chart, setup database in github, stub in code for database)
 
 ## User Stories
 These user stories detail functionality that we believe is fit for the Application we are developing.
