@@ -11,6 +11,7 @@
 
 ## Assignments for Iteration One
 Our assignments are currently tracked through the Issues feature within GitHub. Here our the [tasks for Iteration One] (https://github.com/pdean1/CS6920-Group-4-Project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1%22).
+### Assignments to be picked up
 
 ## User Stories
 These user stories detail functionality that we believe is fit for the Application we are developing.
