@@ -6,6 +6,7 @@
  5. Front end manual testing of the UI and login. 
  6. Authentication class created for login. 
  7. Splash welcome screen that displays user’s name once logged in.
+ 8. database designed and created to add/modify/delete data from user.
 
 
 ## Assignments for Iteration One
