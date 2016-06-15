@@ -1,18 +1,1 @@
-This page is dedicated to our user stories. It contains ideas put together by members of Group 4. These user stories detail functionality that we believe is fit for the Application we are developing.
-
-1. As a normal user, I want to be able to create an account and login, so that I may utilize the budgeting application.
-1. I would like a dashboard that shows my summary, i.e. monthly income, monthly expenses, and savings available.
-1. As a user I’d would like to see visual differences between bills and earnings, so that it is easier to distinguish from the two.
-1. I would like to have an auto sum of my expenses that is offset by my income, so I can see my remaining monthly balance after all expenses.
-1. As a normal user, I would like to create a budget for a specific month with specific characteristics, so that I may manage and see data about my budgeting.
-1. I’d like to designate bills as paid and not counting against me.
-1. I would like to be able to categorize household bills, i.e. car, home, insurance, needs, etc.
-1. As a normal user, I want to be able to designate bills, earnings, etc. as a recurring item, so that when I create a new monthly budget for next month the bills, earnings, etc. will auto-populate in the new budget
-1. I would like a notes or comment section to add reminders about important things.
-1. I would like to view my budget by day, week, month or year at a glance.
-1. I would like a pop up of a bill that is due tomorrow or over due.
-1. I would like to be able to logout with confirmation of my logout displayed.
-1. I would like to see a welcome once logged into the application.
-1. I’d like to be able to manage my account (update/delete).
-1. I’d like to add bank account and debt accounts so that I can check my balances over time.
-1. I would like a notes or comment section to add reminders about important things.
+Contents of this page have been moved to [Iteration 1] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Iteration-1).
