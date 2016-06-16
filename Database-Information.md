@@ -16,8 +16,12 @@ Here is a reversed engineered ERD built from the MySQL Scripts that build the Bu
 
 - Tables
   - Users
+    - This table contains the data necessary for a user to be able to log in using a email and password combination. Possible improvements include adding Name information to help improve personalization of Budget Buddy, but currently there are no plans to do so.
   - Categories
-  - Types
+    - BillCategories
+    - EarningCategories
+    - ExpenseCategories
+  - BudgetTypes
   - Budgets
   - Records
     - Bills
