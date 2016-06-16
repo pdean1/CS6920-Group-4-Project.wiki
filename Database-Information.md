@@ -41,4 +41,6 @@ Here is a reversed engineered ERD built from the MySQL Scripts that build the Bu
 
 ### What you will need
 
+You will need a way to manipulate a MySQL Database ([Toad for MySQL] (http://software.dell.com/products/toad-for-mysql/), [MySQL Workbench] (https://www.mysql.com/products/workbench/), [etc.] (http://lmgtfy.com/?q=How+can+I+make+changes+to+a+mysql+database)), and the [DB Scripts] (https://github.com/pdean1/CS6920-Group-4-Project/tree/master/OtherFiles/Database/Scripts) located in the [Repository] (https://github.com/pdean1/CS6920-Group-4-Project).
+
 ### Steps for setting up the database
