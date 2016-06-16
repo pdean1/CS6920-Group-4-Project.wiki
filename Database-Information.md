@@ -44,3 +44,10 @@ Here is a reversed engineered ERD built from the MySQL Scripts that build the Bu
 You will need a way to manipulate a MySQL Database ([Toad for MySQL] (http://software.dell.com/products/toad-for-mysql/), [MySQL Workbench] (https://www.mysql.com/products/workbench/), [etc.] (http://lmgtfy.com/?q=How+can+I+make+changes+to+a+mysql+database)), and the [DB Scripts] (https://github.com/pdean1/CS6920-Group-4-Project/tree/master/OtherFiles/Database/Scripts) located in the [Repository] (https://github.com/pdean1/CS6920-Group-4-Project).
 
 ### Steps for setting up the database
+1. Start up your preferred tool to manipulate a MySQL database instance
+1. Download the [scripts] (https://github.com/pdean1/CS6920-Group-4-Project/tree/master/OtherFiles/Database/Scripts)or copy and paste them into a script editor
+1. Run the [scripts] (https://github.com/pdean1/CS6920-Group-4-Project/tree/master/OtherFiles/Database/Scripts) in the following order
+  1. [CreateDatabaseAndTableScripts.sql] (https://github.com/pdean1/CS6920-Group-4-Project/blob/master/OtherFiles/Database/Scripts/CreateDatabaseAndTableScripts.sql)
+  1. [CreateViewScripts.sql] (https://github.com/pdean1/CS6920-Group-4-Project/blob/master/OtherFiles/Database/Scripts/CreateViewScripts.sql)
+  1. [PopulateTableScripts.sql] (https://github.com/pdean1/CS6920-Group-4-Project/blob/master/OtherFiles/Database/Scripts/PopulateTableScripts.sql)
+1. You are ready to go!
