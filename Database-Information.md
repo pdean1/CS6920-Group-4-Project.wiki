@@ -15,18 +15,27 @@ Here is a reversed engineered ERD built from the MySQL Scripts that build the Bu
 ### Design Considerations
 
 - Tables
-  - Users
-    - This table contains the data necessary for a user to be able to log in using a email and password combination. Possible improvements include adding Name information to help improve personalization of Budget Buddy, but currently there are no plans to do so.
-  - Categories
-    - BillCategories
-    - EarningCategories
-    - ExpenseCategories
-  - BudgetTypes
-  - Budgets
-  - Records
-    - Bills
-    - Records
-    - Earnings
+  - **Users**
+    - This table contains the data necessary for a user to be able to log in using a _email_ and _password_ combination. Possible improvements include adding Name information to help improve personalization of Budget Buddy, but currently there are no plans to do so.
+  - **Categories** - Help distinguish different categories of sub type records (bills, earnings, and expenses).
+    - _BillCategories_
+	  - Contains the categories for bills
+    - _EarningCategories_
+	  - Contains the categories for earnings
+    - _ExpenseCategories_
+	  - Contains the categories for expenses
+  - **BudgetTypes**
+    - This table contains the possible types of budgets the application can manipulate
+  - **Budgets**
+    - This table can be attaches a user to the various records in their budget.
+  - **Records**
+    - The **Records** table defines simple fields that the _Bills_, _Records_, and _Earnings_ table have in common
+    - _Bills_
+	  - Contains information pertaining to a user's bill
+    - _Expenses_
+	  - Contains information regarding a user's encountered expense
+    - _Earnings_
+	  - Contains information regarding a user's earning	
 
 ## Getting Started
 
