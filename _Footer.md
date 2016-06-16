@@ -1,7 +1,7 @@
 **[Iteration 0] (./Iteration-0)** | **[Iteration 1] (./Iteration-1)** | **[Project Notes] (./Project-Notes)** | **[Database Information] (./Database-Information)**
 --- | --- | --- | ---
 [Source Control] (./Iteration-0#source-control) | [Goals] (./Iteration-1#goals-for-iteration-one) | [Iterations and Deliverables] (./Project-Notes#iterations-and-deliverables) | [Database Design] (./Database-Information#database-design)
-[C# Testing] (./Iteration-0#automated-testing-for-c-code) | [Assignments] (./Iteration-1#assignments-for-iteration-one) |  |   | [Design Considerations] (./Database-Information#design-considerations)
+[C# Testing] (./Iteration-0#automated-testing-for-c-code) | [Assignments] (./Iteration-1#assignments-for-iteration-one) |  | [Design Considerations] (./Database-Information#design-considerations)
 [Tools and Platform] (./Iteration-0#tools-and-platform) | [User Stories] (./Iteration-1#user-stories) |  | [Getting Started] (./Database-Information#getting-started)
 [Project Overview] (./Iteration-0#project-overview) |  |  | [What you will need] (./Database-Information#database-design#what-you-will-need)
 [Vision Statement] (./Iteration-0#vision-statement) |  |  | [Steps for setting up the database] (./Database-Information#steps-for-setting-up-the-database)
