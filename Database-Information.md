@@ -7,7 +7,22 @@ Patrick Dean created the design for the "Budget Buddy" application. It's back en
 Here is an Entity Relationship Diagram representing the above schema:
 
 ![Budget Buddy ERD](https://cloud.githubusercontent.com/assets/16711839/16095071/084cabba-3311-11e6-94c3-a8f561ca86c6.PNG)
+
+Here is a reversed engineered ERD built from the MySQL Scripts that build the Budget Buddy Database: 
+
+![MySQL Workbench ERD](https://raw.githubusercontent.com/pdean1/CS6920-Group-4-Project/master/OtherFiles/Database/Design/Workbench_ERD.PNG)
+
 ### Design Considerations
+
+- Tables
+  - Users
+  - Categories
+  - Types
+  - Budgets
+  - Records
+    - Bills
+    - Records
+    - Earnings
 
 ## Getting Started
 
