@@ -23,6 +23,7 @@ XAMMP is a free locally hosted LAMP (Linux, Apache, MySQL, and PHP) Stack, perfe
 For database support will use Oracle's open source RDBMS, MySQL.
 #### [C# Windows Forms] (https://msdn.microsoft.com/en-us/library/618ayhy6.aspx)
 Our application will be written in C# and use Window's Forms.
+- [C# with MySQL] (http://csharpexamples.com/selectinsertupdatedelete-data-in-mysql-using-c/)
 #### Server
 - [Free MySQL Hosting] (https://www.freemysqlhosting.net/)
   - Patrick Dean has access to this service.
