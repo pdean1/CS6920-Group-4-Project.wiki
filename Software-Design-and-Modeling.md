@@ -11,3 +11,6 @@
 
 #### The initial screen that welcomes the user to the software which will also hold the menu bar for navigation
 ![splash-screen](https://cloud.githubusercontent.com/assets/16619498/16163406/fe659e26-34a6-11e6-8492-bc966a81cb33.png)
+
+#### The first draft of the wire frame
+![wireframe_draft](https://cloud.githubusercontent.com/assets/16619498/16163692/bbc2d8ca-34a8-11e6-9d70-e0abebb453e7.png)
