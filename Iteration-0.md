@@ -9,7 +9,7 @@ To manipulate our repository on the desktop we are using [GitHub Desktop] (https
 ## Automated Testing for C# Code
 #### [Creating Unit tests for your c# code] (http://www.codeproject.com/Articles/391465/Creating-Unit-tests-for-your-csharp-code)
 #### [Walkthrough: Creating and Running Unit Tests for Managed Code] (https://msdn.microsoft.com/en-us/library/ms182532.aspx)
-
+#### [Visiual Studio 2015 C# Testing Guide] (https://www.visualstudio.com/en-us/docs/tfvc/create-and-run-unit-tests-vs)
 ## Tools and Platform
 #### IDE
 Our IDE of choice for developing the application is Visual Studio.
