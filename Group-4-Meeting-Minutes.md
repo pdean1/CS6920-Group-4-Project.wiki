@@ -15,5 +15,5 @@ Points:
 
 ### Minutes from 7:30 pm Meeting today 06/17/2016
 
-
-
+* Point 1: **Major!!!** Iteration 1 functionality limited to login, create user, display dashboard, create a budget, view budgets, manage expenses, manage earnings, manage bills, and view a budget.
+* Point 2: No delete or update functionality in Iteration 1
