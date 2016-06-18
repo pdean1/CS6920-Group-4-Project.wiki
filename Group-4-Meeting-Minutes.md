@@ -17,3 +17,4 @@ Points:
 
 * Point 1: **Major!!!** Iteration 1 functionality limited to login, create user, display dashboard, create a budget, view budgets, manage expenses, manage earnings, manage bills, and view a budget.
 * Point 2: No delete or update functionality in Iteration 1
+* Point 3. Send Professor a email asking for approval on our idea.
