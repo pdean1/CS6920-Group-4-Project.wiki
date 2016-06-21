@@ -18,3 +18,20 @@ Points:
 * Point 1: **Major!!!** Iteration 1 functionality limited to login, create user, display dashboard, create a budget, view budgets, manage expenses, manage earnings, manage bills, and view a budget.
 * Point 2: No delete or update functionality in Iteration 1
 * Point 3. Send Professor a email asking for approval on our idea.
+
+### Minutes from  7:00 pm Meeting on 06/20/2016
+* Point 1 - Iteration 1 due on 06/27/2016 @ 11:59pm
+  * We need the following deliverables for iteration 1:
+    * As of 7:50pm 06/20/2016 there are still 7 open issues this iteration
+    * **All images need to be uploaded to the WIKI**
+    * **Patrick** We want to be able to select data from the database, includes all tables.
+    * We need simple functionality implemented into the dashboard form, Income, expenses, bills, balance, etc.
+    * We need to implement the parent - child form to the welcome parent form... (MDI). This needs to be done one page at a time, i.e. when one child form is opened any other active child forms will close
+    * Implement login functionality in login form (WelcomeScreen form)
+    * Remove Email, add user name and first/last name to the Users Table
+    * Add A message for iteration 1 to inform the user to login as username: guest, password: guest so that they can use a sandbox version of the application with dummy data
+    * Add Insert functionality for Bills, Expenses, and Bills
+    * Functionality for one and only one budget for right now.
+    * 
+* Point 3 -
+* Point 4 -
