@@ -25,13 +25,12 @@ Points:
     * As of 7:50pm 06/20/2016 there are still 7 open issues this iteration
     * **All images need to be uploaded to the WIKI**
     * **Patrick** We want to be able to select data from the database, includes all tables.
-    * We need simple functionality implemented into the dashboard form, Income, expenses, bills, balance, etc.
-    * We need to implement the parent - child form to the welcome parent form... (MDI). This needs to be done one page at a time, i.e. when one child form is opened any other active child forms will close
-    * Implement login functionality in login form (WelcomeScreen form)
-    * Remove Email, add user name and first/last name to the Users Table
-    * Add A message for iteration 1 to inform the user to login as username: guest, password: guest so that they can use a sandbox version of the application with dummy data
-    * Add Insert functionality for Bills, Expenses, and Bills
-    * Functionality for one and only one budget for right now.
-    * 
-* Point 3 -
-* Point 4 -
+    * View
+    * We need simple functionality implemented into the dashboard form, Income, expenses, bills, balance, etc. **Tamiko**
+    * We need to implement the parent - child form to the welcome parent form... (MDI). This needs to be done one page at a time, i.e. when one child form is opened any other active child forms will close **Tamiko**
+    * Implement login functionality in login form (WelcomeScreen form) **Ivy**
+    * Remove Email, add user name and first/last name to the Users Table **Patrick**
+    * Add A message for iteration 1 to inform the user to login as username: guest, password: guest so that they can use a sandbox version of the application with dummy data **Ivy**
+    * Add Insert functionality for Bills, Expenses, and Bills **Patrick**
+    * Add functionality to display budget information to the budget form **Tamiko**
+    * We need session functionality **Patrick**
