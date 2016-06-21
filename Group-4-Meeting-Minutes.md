@@ -29,8 +29,9 @@ Points:
     * We need simple functionality implemented into the dashboard form, Income, expenses, bills, balance, etc. **Tamiko**
     * We need to implement the parent - child form to the welcome parent form... (MDI). This needs to be done one page at a time, i.e. when one child form is opened any other active child forms will close **Tamiko**
     * Implement login functionality in login form (WelcomeScreen form) **Ivy**
+    * Manage expenses, bills, and earnings forms **Ivy**
     * Remove Email, add user name and first/last name to the Users Table **Patrick**
     * Add A message for iteration 1 to inform the user to login as username: guest, password: guest so that they can use a sandbox version of the application with dummy data **Ivy**
-    * Add Insert functionality for Bills, Expenses, and Bills **Patrick**
+    * Add Insert functionality for Earnings, Expenses, and Bills **Patrick**
     * Add functionality to display budget information to the budget form **Tamiko**
     * We need session functionality **Patrick**
