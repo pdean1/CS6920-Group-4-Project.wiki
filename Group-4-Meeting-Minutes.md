@@ -25,7 +25,6 @@ Points:
     * As of 7:50pm 06/20/2016 there are still 7 open issues this iteration
     * **All images need to be uploaded to the WIKI**
     * **Patrick** We want to be able to select data from the database, includes all tables.
-    * View
     * We need simple functionality implemented into the dashboard form, Income, expenses, bills, balance, etc. **Tamiko**
     * We need to implement the parent - child form to the welcome parent form... (MDI). This needs to be done one page at a time, i.e. when one child form is opened any other active child forms will close **Tamiko**
     * Implement login functionality in login form (WelcomeScreen form) **Ivy**
