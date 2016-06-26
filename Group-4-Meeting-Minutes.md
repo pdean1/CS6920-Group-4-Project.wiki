@@ -40,9 +40,9 @@ Points:
   * Clean up the forms make sure they dock within the parent forms **Tamiko**
   * Need insert methods for Bills/Expenses/Earnings **Patrick**
   * Need a fix for cascading forms **Tamiko**
-  * Need visual testing for the application done, make sure there is no issues present in the forms **Patrick & Ivy**
+  * Need visual testing for the application done, make sure there is no issues present in the forms **All**
   * Have the Dashboard be the main page once you sign in **Tamiko**
   * Finish add Bill and add Expense Functionality **Ivy**
-  * Make sure the Menu Strip opens forms and does what is expected, NO unexpected functionality (Bugs) **Tamiko**
-  * Add Tests in Test Project **ALL**
+  * Make sure the Menu Strip opens forms **Tamiko**
+  * Add Tests in Test Project to make sure it does what is expected, NO unexpected functionality (Bugs) **ALL**
 * We have a meeting on Sunday 06/26/2016 @ 7pm
