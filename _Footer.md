@@ -8,4 +8,4 @@
 
 [Project Overview] (./Iteration-0#project-overview) |  | | | [What you will need] (./Database-Information#database-design#what-you-will-need)
 [Vision Statement] (./Iteration-0#vision-statement) |  |  | | [Steps for setting up the database] (./Database-Information#steps-for-setting-up-the-database)
-[Elevator Pitch] (./Iteration-0#elevator-pitch) |  |  | |
+[Elevator Pitch] (./Iteration-0#elevator-pitch) |  |  | 
