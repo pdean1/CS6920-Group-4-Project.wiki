@@ -44,4 +44,4 @@ Points:
   * Finish add Bill and add Expense Functionality **Ivy**
   * Make sure the Menu Strip opens forms and does what is expected, NO unexpected functionality (Bugs) **Tamiko**
   * Add Tests in Test Project **ALL**
-* We have a meeting on Sunday 06/25/2016 @ 7pm
+* We have a meeting on Sunday 06/26/2016 @ 7pm
