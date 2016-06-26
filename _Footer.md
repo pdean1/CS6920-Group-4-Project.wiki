@@ -2,7 +2,7 @@
 --- | --- | --- | --- | --- | ---
 [Source Control] (./Iteration-0#source-control) | [Goals] (./Iteration-1#goals-for-iteration-one) || [Iterations and Deliverables] (./Project-Notes#iterations-and-deliverables) | [Database Design] (./Database-Information#database-design) | [Logo] (./Software-Design-and-Modeling#logo)
 
-[C# Testing] (./Iteration-0#automated-testing-for-c-code) | [Assignments] (./Iteration-1#assignments-for-iteration-one) | |[Meeting Minutes] (./Group-4-Meeting-Minutes#meeting-minutes) | [Design Considerations] (./Database-Information#design-considerations) | [WireFrame] (./Software-Design-and-Modeling#wire-frame)
+[C# Testing] (./Iteration-0#automated-testing-for-c-code) | [Assignments] (./Iteration-1#assignments-for-iteration-one)| |[Meeting Minutes] (./Group-4-Meeting-Minutes#meeting-minutes) | [Design Considerations] (./Database-Information#design-considerations) | [WireFrame] (./Software-Design-and-Modeling#wire-frame)
 
 [Tools and Platform] (./Iteration-0#tools-and-platform) | [User Stories] (./Iteration-1#user-stories) | | | [Getting Started] (./Database-Information#getting-started) | [Mock-ups] (./Software-Design-and-Modeling#mock-ups)
 
