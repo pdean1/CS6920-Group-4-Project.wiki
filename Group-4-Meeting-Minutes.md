@@ -34,3 +34,14 @@ Points:
     * Add Insert functionality for Earnings, Expenses, and Bills **Patrick**
     * Add functionality to display budget information to the budget form **Tamiko**
     * We need session functionality **Patrick**
+### Minutes from 9:00 pm Meeting on 06/25/2016
+* What we have left:
+  * Clean up the forms make sure they dock within the parent forms **Tamiko**
+  * Need insert methods for Bills/Expenses/Earnings **Patrick**
+  * Need a fix for cascading forms **Tamiko**
+  * Need visual testing for the application done, make sure there is no issues present in the forms **Patrick & Ivy**
+  * Have the Dashboard be the main page once you sign in **Tamiko**
+  * Finish add Bill and add Expense Functionality **Ivy**
+  * Make sure the Menu Strip opens forms and does what is expected, NO unexpected functionality (Bugs) **Tamiko**
+  * Add Tests in Test Project **ALL**
+* We have a meeting on Sunday 06/25/2016 @ 7pm
