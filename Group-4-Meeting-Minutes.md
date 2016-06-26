@@ -34,6 +34,7 @@ Points:
     * Add Insert functionality for Earnings, Expenses, and Bills **Patrick**
     * Add functionality to display budget information to the budget form **Tamiko**
     * We need session functionality **Patrick**
+
 ### Minutes from 9:00 pm Meeting on 06/25/2016
 * What we have left:
   * Clean up the forms make sure they dock within the parent forms **Tamiko**
