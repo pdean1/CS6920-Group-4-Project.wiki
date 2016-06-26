@@ -2,6 +2,7 @@
 Welcome to Group 4's project wiki! To better use the wiki we recommend expanding the 'Pages' sidebar to the right. It contains links to other pages within our wiki. Happy Browsing!
 ## [Iteration 0] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Iteration-0)
 ## [Iteration 1] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Iteration-1)
+## [Iteration 2] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Iteration-2)
 
 ***
 
