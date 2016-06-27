@@ -14,12 +14,12 @@ We would like to expand upon functionality including, allowing a user to add, up
 * Fix docking issues/cascading issues within the parent form
 * Remove description fields from categories tables, these are not needed
 * Add Bill reminder to the dashboard
-  * This requires analyzing
-* Add 
+  * This requires analyzing the due date and seeing what bills have not been paid
 
 ### Assignments for Iteration Two
 
 Assignments for iteration two are listed [here] (https://github.com/pdean1/CS6920-Group-4-Project/milestones/Iteration%202)
 
 ### Iteration Modeling
-Here is a [link to the database model] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Database-Information#database-design)
+* Here is a [link to the database model] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Database-Information#database-design)
+* Here is a [link to the wireframe and ui mockups] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Software-Design-and-Modeling#wire-frame)
