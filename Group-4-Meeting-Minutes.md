@@ -50,3 +50,4 @@ Points:
 ### Minutes from 7:30 pm Meeting on 06/26/2016
 * Need to complete iteration
 * We created [goals for iteration 2] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Iteration-2#goals-for-iteration-two)
+* Meeting tomorrow 06/27/2016 @ 7:30pm
