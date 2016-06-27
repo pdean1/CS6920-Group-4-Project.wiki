@@ -6,12 +6,17 @@ We would like to expand upon functionality including, allowing a user to add, up
 
 ### Goals for Iteration Two
 
-* Allowing a user to create an account
+* Allow a user to create an account
 * Allow a user to add/delete/edit a budget
 * Allow a user to delete/edit records (expenses, earnings, bills).
 * Allow a user to manage multiple budgets
   * Allow a user to select one of many budgets they own to add/delete/update records
-* Fix docking issues within the parent form
+* Fix docking issues/cascading issues within the parent form
 * Remove description fields from categories tables, these are not needed
+* Add Bill reminder to the dashboard
+  * This requires analyzing
+* Add 
 
 ### Assignments for Iteration Two
+
+Assignments for iteration two are listed [here] (https://github.com/pdean1/CS6920-Group-4-Project/milestones/Iteration%202)
