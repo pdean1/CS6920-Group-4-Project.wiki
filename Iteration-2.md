@@ -20,7 +20,7 @@ We would like to expand upon functionality including, allowing a user to add, up
 
 **Patrick Dean** | **Tamiko Williams** |**Ivy** 
 --- | --- | --- | 
- | | | 
+ Issue #| Issue #| Issue # | 
 
 ### Iteration Modeling
 * Here is a [link to the database model] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Database-Information#database-design)
