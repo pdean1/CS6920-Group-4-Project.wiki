@@ -21,7 +21,8 @@ We would like to expand upon functionality including, allowing a user to add, up
 **Patrick Dean** | **Tamiko Williams** |**Ivy** 
 --- | --- | --- | 
  Issue #| Issue #| Issue # | 
-[Mantain Buttons](https://github.com/pdean1/CS6920-Group-4-Project/issues/62)|[Dock in Parent](https://github.com/pdean1/CS6920-Group-4-Project/issues/59)|[Add new user](https://github.com/pdean1/CS6920-Group-4-Project/issues/52)|[View different Budgets from any form](https://github.com/pdean1/CS6920-Group-4-Project/issues/60)|
+[Mantain Buttons](https://github.com/pdean1/CS6920-Group-4-Project/issues/62)|[Dock in Parent](https://github.com/pdean1/CS6920-Group-4-Project/issues/59)|[Add new user](https://github.com/pdean1/CS6920-Group-4-Project/issues/52)|
+[View different Budgets from any form](https://github.com/pdean1/CS6920-Group-4-Project/issues/60)|
         | |[View Bill Activity from the Bill Form](https://github.com/pdean1/CS6920-Group-4-Project/issues/65)
 ### Iteration Modeling
 * Here is a [link to the database model] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Database-Information#database-design)
