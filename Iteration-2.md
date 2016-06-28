@@ -3,13 +3,13 @@
 ### Project Scope Description
 Four Group Technologies brings you the "Budget Buddy" a highly user friendly and easy to understand application. In this next phase of the Budget Buddy application the user will able to create a custom log in, manage multiple budgets at one time, and remove, edit or delete earnings, expenses, and bills. Our application will be more dynamic in this phase then ever before. 
 
-### Project deliverables 
-At the end of this iteration we will deliver our phase 2 encompassing all the added features and upgrades discussed in our descriptions. 
+### Project Deliverables 
+At the end of this iteration we will deliver our phase 2 encompassing all the added features and upgrades discussed in our descriptions/goals. 
 
-### Project boundaries / constraints
-Phase 2 will not include such features such as savings tips or other info related features. They will be included in phase 3 of our final roll out.  
+### Project Boundaries / Constraints
+Phase 2 will not include such features such as savings tips or other info related features. They will however be included in our phase 3 final roll out.  
 
-### Project assumptions 
+### Project Assumptions 
 We are working under the assumption that the user will want access to multiple budgets, view for each category they've created and bill reminders to assist in managing their funds.
 
 ### Our Objective
