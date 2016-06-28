@@ -1,22 +1,34 @@
 ## Scope for Iteration Two
 
-### Objective
+### Project Scope Description
+Four Group Technologies brings you the "Budget Buddy" a highly user friendly and easy to understand application. In this next phase of the Budget Buddy application the user will able to create a custom log in, manage multiple budgets at one time, and remove, edit or delete earnings, expenses, and bills. Our application will be more dynamic in this phase then ever before. 
 
-We would like to expand upon functionality including, allowing a user to add, update, and delete budgets, earnings, bills, and expenses and allowing the user to create an account withing the application.
+### Project deliverables 
+At the end of this iteration we will deliver our phase 2 encompassing all the added features and upgrades discussed in our descriptions. 
+
+### Project boundaries / constraints
+Phase 2 will not include such features such as savings tips or other info related features. They will be included in phase 3 of our final roll out.  
+
+### Project assumptions 
+We are working under the assumption that the user will want access to multiple budgets, view for each category they've created and bill reminders to assist in managing their funds.
+
+### Our Objective
+
+To expand upon the functionality including but not limited to, allowing a user to update, and delete budgets, earnings, bills, and expenses. Allowing the user to create an account withing the application. Allowing the user to have multiple budgets to manage. Providing the user with extra features to assist in the effective management of those budgets and more ease of use features. 
 
 ### Goals for Iteration Two
 
 * Allow a user to create an account
-* Allow a user to add/delete/edit a budget
+* Allow a user to delete/edit a budget
 * Allow a user to delete/edit records (expenses, earnings, bills).
 * Allow a user to manage multiple budgets
   * Allow a user to select one of many budgets they own to add/delete/update records
-* Fix docking issues/cascading issues within the parent form
+* Fix docking issues/cascading issues within the parent form to improve user experience.
 * Remove description fields from categories tables, these are not needed
-* Add Bill reminder to the dashboard
+* Add Bill reminders to the dashboard
   * This requires analyzing the due date and seeing what bills have not been paid
 
-### Assignments for Iteration Two
+### Our Currently Assigned Task for Iteration Two
 
 **Patrick Dean** | **Tamiko Williams** |**Ivy** 
 --- | --- | --- | 
