@@ -23,7 +23,7 @@ We would like to expand upon functionality including, allowing a user to add, up
 Issues| Issues| Issues | 
 [Tab](https://github.com/pdean1/CS6920-Group-4-Project/issues/61)|[View Earnings Activity](https://github.com/pdean1/CS6920-Group-4-Project/issues/67)|[Add new user](https://github.com/pdean1/CS6920-Group-4-Project/issues/52)|
 [View different Budgets from any form](https://github.com/pdean1/CS6920-Group-4-Project/issues/60)|[Edit Earnings](https://github.com/pdean1/CS6920-Group-4-Project/issues/68) |[View Bill Activity](https://github.com/pdean1/CS6920-Group-4-Project/issues/65)|
-[Remove Description fields from Application](https://github.com/pdean1/CS6920-Group-4-Project/issues/58)|[Delete Earnings](https://github.com/pdean1/CS6920-Group-4-Project/issues/55)|[View Expense Activities](https://github.com/pdean1/CS6920-Group-4-Project/issues/66)|
+[Remove Description fields from Application](https://github.com/pdean1/CS6920-Group-4-Project/issues/58)|[Delete Earnings](https://github.com/pdean1/CS6920-Group-4-Project/issues/55)|[Delete Bill](https://github.com/pdean1/CS6920-Group-4-Project/issues/53)|
 [Install Wizard](https://github.com/pdean1/CS6920-Group-4-Project/issues/71)|[Maintain Buttons](https://github.com/pdean1/CS6920-Group-4-Project/issues/62)|[Edit Bill](https://github.com/pdean1/CS6920-Group-4-Project/issues/70)|
 [Budget Balance](https://github.com/pdean1/CS6920-Group-4-Project/issues/63)|[Dock in Parent](https://github.com/pdean1/CS6920-Group-4-Project/issues/59)|[View Expense Activities](https://github.com/pdean1/CS6920-Group-4-Project/issues/66)|
 ### Iteration Modeling
