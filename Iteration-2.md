@@ -1,4 +1,4 @@
-## Scope for Iteration Two
+## Project Scope
 
 ### Project Scope Description
 Four Group Technologies brings you the "Budget Buddy" a highly user friendly and easy to understand application. In this next phase of the Budget Buddy application the user will able to create a custom log in, manage multiple budgets at one time, and remove, edit or delete earnings, expenses, and bills. Our application will be more dynamic in this phase then ever before. 
