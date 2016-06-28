@@ -1,3 +1,6 @@
+## [Iteration one downloadable zip file containing executable] (http://stu.westga.edu/~pdean1/budgetbuddyexecutable/BudgetBuddyExecutable.zip)
+
+
 ## Goals for Iteration One
  1. Basic mock-up or wire sketch for visualization. 
  2. User interface designed with basic forms, i.e. (welcome page, login popup, dashboard page, manage expense page)
