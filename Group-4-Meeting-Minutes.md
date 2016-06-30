@@ -53,11 +53,14 @@ Points:
 * We created [goals for iteration 2] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Iteration-2#goals-for-iteration-two)
 * Meeting tomorrow 06/27/2016 @ 7:30pm
 
-### Meeting Notes
+### Minutes from 8:15 pm Meeting on 06/29/2016
 
-* Get Tamiko and Ivy more involved in back end and utility scripts
+* Get **Tamiko** and **Ivy** more involved in back end and utility scripts
+  * Update, delete functionality of records in the database
+  * UI Validation routines
 * Only commit once per issue
 * Document some database details
-* Need a form to select one and only one budget to load into session
-* Remove the categories and budget types table
+  * remove categories and types tables and any dependencies
+  * explain complex aspects of the database
+* Need a form to select one and only one budget to load into session **Patrick**
 * Stop tracking dll, exes... anything that is in bin/Debug and bin/Release
