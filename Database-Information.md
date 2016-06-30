@@ -1,6 +1,6 @@
 ## Database Design
 
-Patrick Dean created the design for the "Budget Buddy" application. It's back end is written for MySQL. Here is the database schema design:
+**Note**, some diagrams are out of date, however the overall direction and design remains the same. Patrick Dean created the design for the "Budget Buddy" application. It's back end is written for MySQL. Here is the database schema design:
 
 ![Budget Buddy DB Schema Design](https://cloud.githubusercontent.com/assets/16711839/16095072/0858bb4e-3311-11e6-8e78-a815f17e30e4.PNG)
 
