@@ -1,1 +1,0 @@
-Contents of this page have been moved to [Iteration 1] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Iteration-1).
