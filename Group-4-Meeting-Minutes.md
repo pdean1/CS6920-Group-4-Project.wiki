@@ -66,7 +66,7 @@ Points:
 * Stop tracking dll, exes... anything that is in bin/Debug and bin/Release
 
 ### Minutes from 8:00 pm Meeting on 07/08/2016
-   #### Finishing up for iteration 2
+   Finishing up for iteration 2
 * Patrick - will add issues to github, fixing bugs, and values/session updating.
 * Ivy - will create/edit budget, edit bills. 
 * Tamiko - add text boxes for editing budget information on dashboard, edit earnings, expenses.  
