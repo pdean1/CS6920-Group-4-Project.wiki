@@ -3,6 +3,7 @@ Welcome to Group 4's project wiki! To better use the wiki we recommend expanding
 ## [Iteration 0] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Iteration-0)
 ## [Iteration 1] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Iteration-1)
 ## [Iteration 2] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Iteration-2)
+## [Iteration 3] (https://github.com/pdean1/CS6920-Group-4-Project/wiki/Iteration-3)
 
 ***
 
