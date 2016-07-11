@@ -19,5 +19,5 @@ To spend this iteration building upon and expanding our program. We will focus o
 * Adding export for csv to excel format.
 * Adding the ability to select budget various on the dashboard form.
 * Adding the ability to add notes or comments.
-
+* Provide tips to the user on how to use the application
 
