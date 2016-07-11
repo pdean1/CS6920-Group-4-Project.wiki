@@ -71,7 +71,7 @@ Points:
 * Ivy - will create/edit budget, edit bills. 
 * Tamiko - add text boxes for editing budget information on dashboard, edit earnings, expenses.  
 
-Minutes from 7:50 pm Meeting on 07/10/2016
+### Minutes from 7:50 pm Meeting on 07/10/2016
 
 More on Finishing up for iteration 2 and planning for iteration 3
 
