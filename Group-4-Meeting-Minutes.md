@@ -70,3 +70,11 @@ Points:
 * Patrick - will add issues to github, fixing bugs, and values/session updating.
 * Ivy - will create/edit budget, edit bills. 
 * Tamiko - add text boxes for editing budget information on dashboard, edit earnings, expenses.  
+
+Minutes from 7:50 pm Meeting on 07/10/2016
+
+More on Finishing up for iteration 2 and planning for iteration 3
+
+* We will all make any fixes needed to prepare for final delivery. 
+* Our last meeting for this iteration will be tomorrow at 7:30pm.
+- No more enhancements will be made until iteration 3
