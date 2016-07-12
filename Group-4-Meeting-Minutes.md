@@ -78,3 +78,9 @@ More on Finishing up for iteration 2 and planning for iteration 3
 * We will all make any fixes needed to prepare for final delivery. 
 * Our last meeting for this iteration will be tomorrow at 7:30pm.
 - No more enhancements will be made until iteration 3
+
+### Minutes from 07/11/2016 at 7:45p
+
+Completing Iteration 2: [Link to .exe] (http://stu.westga.edu/~pdean1/budgetbuddyexecutable/BudgetBuddyExecutable-I2.zip)
+
+**NEXT MEETING Tuesday, July 19th, 2016**
