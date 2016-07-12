@@ -17,6 +17,7 @@ We are also assuming that since this is the last iteration that we will need all
 To spend this iteration building upon and expanding our program. We will focus on enhancements not changes this go around. We will also spend time polishing and perfecting the program to enhance the user's experience.
 
 ### Our initials Goals for Iteration Three to be expound upon later
+* Password Encryption
 * Adding import to csv to excel format.
 * Adding export for csv to excel format.
 * Adding the ability to select budget various on the dashboard form.
