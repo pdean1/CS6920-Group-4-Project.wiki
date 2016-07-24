@@ -91,3 +91,12 @@ Completing Iteration 2: [Link to .exe] (http://stu.westga.edu/~pdean1/budgetbudd
 - Swapped tasks from Ivy to Patrick. [#66] (https://github.com/pdean1/CS6920-Group-4-Project/issues/60)
 - Tamiko to implement tips first, then notes, and after Ivy completes the data grid adds of bills earnings and expenses Tamiko will remove the add forms from the respective view
 - Our next meeting is at **07/24/2016** at **7:30p**
+
+### Meeting Notes for 07/24/2016 
+
+- Move calculator to side panel of main form
+- move the create budget to the dashboard
+- make more room for bills still due
+- look at cause for null rows in data grids
+- remove income remaining from dashboard
+- remove code that wants a BudgetNotes.txt file
