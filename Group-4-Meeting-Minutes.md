@@ -94,12 +94,12 @@ Completing Iteration 2: [Link to .exe] (http://stu.westga.edu/~pdean1/budgetbudd
 
 ### Meeting Notes for 07/24/2016 
 
-- Move calculator to side panel of main form - Tamiko
+- Move calculator to side panel of main form - Tamiko - done
 - move the create budget to the dashboard - Patrick 
-- make more room for bills still due - Tamiko
+- make more room for bills still due - Tamiko - done
 - look at cause for null rows in data grids - Patrick & Ivy
 - remove income remaining from dashboard - Patrick
-- remove code that wants a BudgetNotes.txt file - Tamiko
+- remove code that wants a BudgetNotes.txt file - Tamiko -done
 - remove add bill form from ManageBills - Ivy
 - add tips to each tab & disable the tip text box. - Tamiko
 
