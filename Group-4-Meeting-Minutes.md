@@ -102,3 +102,5 @@ Completing Iteration 2: [Link to .exe] (http://stu.westga.edu/~pdean1/budgetbudd
 - remove code that wants a BudgetNotes.txt file - Tamiko
 - remove add bill form from ManageBills - Ivy
 - add tips to each tab & disable the tip text box. - Tamiko
+
+**Meeting Wednesday, July 27th, 2016 @ 7:30pm** this is the **final** bug squashing event!!!
