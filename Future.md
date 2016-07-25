@@ -1,0 +1,8 @@
+## List of known bugs
+- A
+
+## Future Features
+
+1. (n) number of days before a bill is due, the application could notify the user of this upcoming bill. n would be set by the user.
+1. Add search functionality to the application where a user could search for a specific record (i.e. bill, earning, expense) and have the option to use filters such as a specific date range, etc.
+1. Have the application generate reports for the user from records within the budget.
