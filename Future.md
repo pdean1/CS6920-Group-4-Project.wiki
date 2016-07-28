@@ -1,6 +1,6 @@
 ## List of known bugs
 - Manage bills allows for future paid dates to be added. It should only allow the current date as the highest date for payment. 
-- Calculator calculates til infinity or no number at all (NAN). 
+- Calculator calculates till infinity or no number at all (NAN). 
 - There are no limits on the amount of negative or positive income the budget will allow. 
 
 ## Future Features
