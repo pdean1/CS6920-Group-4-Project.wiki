@@ -1,3 +1,10 @@
+### [Iteration 3 Executable] (http://stu.westga.edu/~pdean1/budgetbuddyexecutable/BudgetBuddyExecutable-I3.zip)
+
+### [Iteration 3 Known Bugs] (./Future#list-of-known-bugs)
+
+### [3 Features for the next Iteration] (./Future#future-features)
+
+
 ## Project Scope Description
 
 Four Group Technologies has made significant progress in bring you the last budget application you will ever need in your lifetime. It is loaded with new features that are ready to use with a single click of a button. In the next phase of Buddy Budget we want to dazzle and amaze you with tons of extras to make budget planning super simple and fun. This iteration we'll add the ability to import and export CSV files to excel formats. You will have access to a notepad to leave comments for yourself. Your finished application will offer daily tips, the ability to change budgets, and save your selected budget as an excel form. 
