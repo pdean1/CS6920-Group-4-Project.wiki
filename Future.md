@@ -1,5 +1,5 @@
 ## List of known bugs
-- A
+- Manage bills allows for future paid dates to be added. It should only allow the current date as the highest date for payment. 
 
 ## Future Features
 
