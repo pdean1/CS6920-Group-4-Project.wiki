@@ -2,7 +2,7 @@
 
 ### [Iteration 3 Known Bugs] (./Future#list-of-known-bugs)
 
-### [3 Features for the next Iteration] (./Future#future-features)
+### [Features for the next Iteration] (./Future#future-features)
 
 
 ## Project Scope Description
